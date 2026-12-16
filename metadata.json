@@ -1,0 +1,6 @@
+{
+  "name": "Ledgely — SaaS Invoice Generator",
+  "description": "A modern invoicing SaaS workspace with guided onboarding, client and service catalogs, live invoice customization, and print-ready PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
