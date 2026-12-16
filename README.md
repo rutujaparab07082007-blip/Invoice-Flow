@@ -107,3 +107,7 @@ The project also provided hands-on experience with frontend development, authent
 ---
 
 **Invoice Flow** — Making invoicing simpler, smarter, and more organized.
+## 📄 License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
